@@ -103,7 +103,7 @@
 
 ---
 
-## Instance methods
+## Instance properties
 
 | Propertie |  |  |  |
 | --- | --- | --- | --- |
