@@ -72,7 +72,7 @@ httpStatusEnum.HttpStatus;
 
 ---
 
-## Classes
+## [Classes](https://github.com/nuka9510/http-status-enum/wiki/Classes)
 
 * **[HttpStatus](https://github.com/nuka9510/http-status-enum/wiki/Classes#httpstatus)**
   * [Enum constants](https://github.com/nuka9510/http-status-enum/wiki/Classes#enum-constants)
