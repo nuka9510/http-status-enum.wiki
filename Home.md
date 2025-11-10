@@ -76,10 +76,12 @@ httpStatusEnum.HttpStatus;
 
 * **[HttpStatus](https://github.com/nuka9510/http-status-enum/wiki/Classes#httpstatus)**
   * [Enum constants](https://github.com/nuka9510/http-status-enum/wiki/Classes#enum-constants)
-  * [Instance methods](https://github.com/nuka9510/http-status-enum/wiki/Classes#instance-methods)
+  * [Instance properties](https://github.com/nuka9510/http-status-enum/wiki/Classes#instance-properties)
+  * [Static methods](https://github.com/nuka9510/http-status-enum/wiki/Classes#static-methods)
 * **[StatusType](https://github.com/nuka9510/http-status-enum/wiki/Classes#statustype)**
   * [Enum constants](https://github.com/nuka9510/http-status-enum/wiki/Classes#enum-constants-1)
-  * [Instance methods](https://github.com/nuka9510/http-status-enum/wiki/Classes#instance-methods-1)
+  * [Instance properties](https://github.com/nuka9510/http-status-enum/wiki/Classes#instance-properties-1)
+  * [Static methods](https://github.com/nuka9510/http-status-enum/wiki/Classes#static-methods-1)
 
 ---
 
