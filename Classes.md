@@ -71,7 +71,7 @@
 
 ## Instance properties
 
-| Propertie |  |  |  |
+| Property |  |  |  |
 | --- | --- | --- | --- |
 | value | `number` | `readonly` | * `HttpStatus`객체 고유 값 |
 | name | `string` | `readonly` | * `HttpStatus`명 |
@@ -105,7 +105,7 @@
 
 ## Instance properties
 
-| Propertie |  |  |  |
+| Property |  |  |  |
 | --- | --- | --- | --- |
 | value | `string` | `readonly` | * `StatusType`객체 고유 값 |
 | name | `string` | `readonly` | * `StatusType`명 |
